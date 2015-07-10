@@ -59,6 +59,7 @@ Die Definition der Ausgänge, die man verwenden möchte, nimmt man in der Sektio
     16 = Tueroffner
 
 Die Ausgänge, die man hier definiert hat, können in der weiteren Konfiguration dann mit dem zugewiesenen Namen verwendet werden.
+Anmerkung: DoorPi bezieht sich bei der Nummierung der Pins auf die Stiftleiste.
 
 #### Eingänge
 Um den Eingängen Aktionen zuzuweisen, beginnt man eine Sektion `<keyboardname_InputPins`. Hier weist man einem Eingang eine bestimmte Aktion zu. Zu beachten ist, dass jedem Eingang momentan nur eine Aktion zugewiesen werden kann. Beispiel:
