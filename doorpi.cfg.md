@@ -265,7 +265,9 @@ Sektion zur Konfiguration eines vorher unter dem Namen <i>Keyboardalias</i> in <
  <tr><td>Wert</td><td><i>Aktion</i></td></tr>
  <tr><td>Vorgabe</td><td></td></tr>
  <tr><td></td><td>Führt bei der Auslösung von <i>Pin<i> die gewählte <i>Aktion</i> aus.<br />
-Für mögliche Aktionen s.u.</td></tr>
+Für mögliche Aktionen s.u.<br />
+Anmerkung: Bei gpio bezieht sich die Nummierung der Pins auf die Stiftleiste.
+</td></tr>
 </table>
 
 ## [<i>Keyboardalias</i>_OutputPins]
@@ -273,7 +275,8 @@ Für mögliche Aktionen s.u.</td></tr>
  <tr><td>Schlüssel</td><td width="100%"><b><i>Pin</i></b></td></tr>
  <tr><td>Wert</td><td><i>Alias</i></td></tr>
  <tr><td>Vorgabe</td><td></td></tr>
- <tr><td></td><td>Definiert <i>Pin<i> als Ausgang mit dem Namen <i>Alias</i>.
+ <tr><td></td><td>Definiert <i>Pin<i> als Ausgang mit dem Namen <i>Alias</i>.<br />
+Anmerkung: Bei gpio bezieht sich die Nummierung der Pins auf die Stiftleiste.
 </td></tr>
 </table>
 
