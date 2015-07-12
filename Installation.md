@@ -86,8 +86,24 @@ Durch einen Eintrag in der `/etc/modules` wird das Modul automatisch beim Starte
     echo bcm2835-v4l2 >> /etc/modules
 
 #### RFID
-Anleitung folgt
+Zur Türöffnung per RFID Karte oder Anhänger kann das RDM6300 Modul verwendet werden. Nachdem man das Modul korrekt am seriellen Eingang angeschlossen hat (3,3V Eingangsspannung an GPIO beachten), muss man die bei Raspbian standardmäßig aktivierte serielle Konsole abschalten. Dazu entfernt man in der Zeile in `/boot/cmdline.txt` den Parameter
 
+    console=ttyAMA0,115200
+
+und in der `/etc/inittab` die Zeile
+
+    T0:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100
+
+oder kommentiert sie aus und startet das Gerät neu. Anschließend konfiguriert man das Modul in der `doorpi.cfg`, z.B. so:
+
+    [keyboards]
+    rfid = rdm6300
+    #port = /dev/ttyAMA0 (default)
+
+    [rfid_InputPins]
+    83408008 = out:Tueroeffner,1,0,3
+
+Der erste Abschnitt sagt DoorPi das RFID Modul zu verwenden. Die zweite Sektion definiert die Aktion, die Tür zu öffnen, wenn der RFID Key "83408008" erkannt wird. Weitere Karten können entsprechend ergänzt werden.
 
 ***
 
