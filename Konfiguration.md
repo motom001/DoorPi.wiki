@@ -76,8 +76,20 @@ Hiermit ist es zum Beispiel möglich, den Türöffner für drei Sekunden beim Dr
     [DTMF]
     "#" = out:Tueroffner,1,0,3
 
+### RFID
+Hat man die serielle Konsole deaktiviert (siehe [[Installation]]), kann Sie von DoorPi verwendet werden, um Signale vom RDM6300 RFID Modul zu empfangen. Dazu konfiguriert man das Modul in der `doorpi.cfg`, z.B. so:
+
+    [keyboards]
+    rfid = rdm6300
+    #port = /dev/ttyAMA0 (default)
+
+    [rfid_InputPins]
+    83408008 = out:Tueroeffner,1,0,3
+
+Der erste Abschnitt sagt DoorPi das RFID Modul zu verwenden. Die zweite Sektion definiert die Aktion, die Tür zu öffnen, wenn der RFID Key "83408008" erkannt wird. Weitere Keys und ihre Aktionen können entsprechend ergänzt werden.
 
 ## erweiterte Konfiguration
+
 DoorPi bietet eine Reihe weiterer Konfigurationsmöglichkeiten, wie z.B. die Aufnahme von Anrufen, den Versand von E-Mails oder die Möglichkeit, die Türstelle anzurufen. Eine detaillierte Auflistung der Konfigurationsmöglichkeiten ist in [[doorpi.cfg]] zu finden.
 
 ## Events
