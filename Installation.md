@@ -72,7 +72,7 @@ Anschließend muss das Log-Verzeichnis erstellt und die Rechte angepasst werden:
 
 Jetzt noch DoorPi als System-Dienst installieren und beim Booten aktivieren:
 
-    sudo cp docs/service/doorpi /etc/init.d/
+    sudo cp /home/DoorPI/docs/service/doorpi /etc/init.d/
     sudo update-rc.d doorpi defaults
 
 #### Video
