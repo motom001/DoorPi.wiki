@@ -8,6 +8,17 @@ Sektion für generelle Einstellungen von DoorPi
  <tr><td>Vorgabe</td><td> - </td></tr>
  <tr><td></td><td>Setzt <i>OutputPin</i> jede Sekunde high bzw. low, z.B. um eine LED blinken zu lassen.</td></tr>
 </table>
+
+## [SIP-Phone]
+
+Einstellungen für den SIP-Client und Anrufe
+
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>sipphonetyp</b></td></tr>
+ <tr><td>Wert</td><td>linphone, dummy, (pjsua)</td></tr>
+ <tr><td>Vorgabe</td><td>dummy</td></tr>
+ <tr><td></td><td>Wählt die zu verwendende SIP-Implementierung. Da <i>pjsua</i> derzeit nicht vollständig funktioniert, wird <i>linphone</i> empfohlen. Falls kein SIP verwendet werden soll, kann <i>dummy</i> gesetzt werden</td></tr>
+</table>
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>eventlog</b></td></tr>
  <tr><td>Wert</td><td><i>Dateiname</i></td></tr>
@@ -31,17 +42,6 @@ Sektion für generelle Einstellungen von DoorPi
  <tr><td>Wert</td><td><i>Dateiname (WAV)</i></td></tr>
  <tr><td>Vorgabe</td><td> - </td></tr>
  <tr><td></td><td>WAV-Datei die beim Anklingeln abgespielt wird. Falls die Datei nicht existiert aber angegeben ist, wird ein "tuten" generiert und als Datei abgespeichert.</td></tr>
-</table>
-
-## [SIP-Phone]
-
-Einstellungen für den SIP-Client und Anrufe
-
-<table>
- <tr><td>Schlüssel</td><td width="100%"><b>sipphonetyp</b></td></tr>
- <tr><td>Wert</td><td>linphone, dummy, (pjsua)</td></tr>
- <tr><td>Vorgabe</td><td>dummy</td></tr>
- <tr><td></td><td>Wählt die zu verwendende SIP-Implementierung. Da <i>pjsua</i> derzeit nicht vollständig funktioniert, wird <i>linphone</i> empfohlen. Falls kein SIP verwendet werden soll, kann <i>dummy</i> gesetzt werden</td></tr>
 </table>
 
 Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
