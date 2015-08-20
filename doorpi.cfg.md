@@ -8,6 +8,12 @@ Sektion für generelle Einstellungen von DoorPi
  <tr><td>Vorgabe</td><td> - </td></tr>
  <tr><td></td><td>Setzt <i>OutputPin</i> jede Sekunde high bzw. low, z.B. um eine LED blinken zu lassen.</td></tr>
 </table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>eventlog</b></td></tr>
+ <tr><td>Wert</td><td><i>Dateiname</i></td></tr>
+ <tr><td>Vorgabe</td><td>!BASEPATH!/conf/eventlog.db</td></tr>
+ <tr><td></td><td>Eventlog Datenbank Datei in der alle Events aufgezeichnet werden</td></tr>
+</table>
 
 ## [SIP-Phone]
 
@@ -18,12 +24,6 @@ Einstellungen für den SIP-Client und Anrufe
  <tr><td>Wert</td><td>linphone, dummy, (pjsua)</td></tr>
  <tr><td>Vorgabe</td><td>dummy</td></tr>
  <tr><td></td><td>Wählt die zu verwendende SIP-Implementierung. Da <i>pjsua</i> derzeit nicht vollständig funktioniert, wird <i>linphone</i> empfohlen. Falls kein SIP verwendet werden soll, kann <i>dummy</i> gesetzt werden</td></tr>
-</table>
-<table>
- <tr><td>Schlüssel</td><td width="100%"><b>eventlog</b></td></tr>
- <tr><td>Wert</td><td><i>Dateiname</i></td></tr>
- <tr><td>Vorgabe</td><td>!BASEPATH!/conf/eventlog.db</td></tr>
- <tr><td></td><td>Eventlog Datenbank Datei in der alle Events aufgezeichnet werden</td></tr>
 </table>
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>records</b></td></tr>
