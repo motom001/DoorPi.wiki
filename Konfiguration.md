@@ -13,12 +13,6 @@ Es gibt Sektionen und Parameter. Sektionen sind von [ und ] eingeschlossen. Para
     Schlüssel1 = Wert1
     Schlüssel2 = Wert2
 
-
-### Beispieldatei
-Eine Beispielkonfiguration wird als Vorlage mitgeliefert. Diese Datei ist auch hier zu finden:
-[doorpi.cfg](https://github.com/motom001/DoorPi/blob/master/conf/doorpi.cfg)
-
-
 ## Grundkonfiguration
 
 ### SIP Einstellungen
