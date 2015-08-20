@@ -40,8 +40,8 @@ Einstellungen für den SIP-Client und Anrufe
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>dialtone</b></td></tr>
  <tr><td>Wert</td><td><i>Dateiname (WAV)</i></td></tr>
- <tr><td>Vorgabe</td><td> - </td></tr>
- <tr><td></td><td>WAV-Datei die beim Anklingeln abgespielt wird. Falls die Datei nicht existiert aber angegeben ist, wird ein "tuten" generiert und als Datei abgespeichert. Beispiel: !BASEPATH!/doorpi/media/ShortDialTone.wav</td></tr>
+ <tr><td>Vorgabe</td><td>!BASEPATH!/doorpi/media/ShortDialTone.wav</td></tr>
+ <tr><td></td><td>WAV-Datei die beim Anklingeln abgespielt wird. Falls die Datei nicht existiert aber angegeben ist, wird ein "tuten" generiert und als Datei abgespeichert.</td></tr>
 </table>
 
 Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
