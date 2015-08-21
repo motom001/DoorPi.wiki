@@ -389,5 +389,145 @@ Beispiel
  <tr><td></td><td>Schreibt <i>Nachricht</i> ins Logfile.</td></tr>
 </table>
 
+## [DoorPiWeb]
+
+Dieser Teil beinhaltet die Grundeinstellungen für den doorpi Webserver.
+
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>ip</b></td></tr>
+ <tr><td>Wert</td><td><i>IP Adresse<i></td></tr>
+ <tr><td>Vorgabe</td><td>-</td></tr>
+ <tr><td></td><td>IP Adresse des Webservers</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>port</b></td></tr>
+ <tr><td>Wert</td><td><i>Server Port<i></td></tr>
+ <tr><td>Vorgabe</td><td>8080</td></tr>
+ <tr><td></td><td>Port Adresse des Webservers</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>indexfile</b></td></tr>
+ <tr><td>Wert</td><td><i>Ressource<i></td></tr>
+ <tr><td>Vorgabe</td><td>index.html</td></tr>
+ <tr><td></td><td>Startseite von DoorPiWeb.</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>loginfile</b></td></tr>
+ <tr><td>Wert</td><td><i>Ressource<i></td></tr>
+ <tr><td>Vorgabe</td><td>login.html</td></tr>
+ <tr><td></td><td>Loginseite von DoorPiWeb.</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>www</b></td></tr>
+ <tr><td>Wert</td><td><i>Pfad<i></td></tr>
+ <tr><td>Vorgabe</td><td>!BASEPATH!/../DoorPiWeb</td></tr>
+ <tr><td></td><td>Pfad zum DoorPiWeb Ordner.</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>online_fallback</b></td></tr>
+ <tr><td>Wert</td><td><i>Webadresse<i></td></tr>
+ <tr><td>Vorgabe</td><td>http://motom001.github.io/DoorPiWeb</td></tr>
+ <tr><td></td><td>Wenn DoorPiWeb nicht erreichbar, wird die aktuelle Webseite von github geladen.</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>public</b></td></tr>
+ <tr><td>Wert</td><td><i>Areaname<i></td></tr>
+ <tr><td>Vorgabe</td><td>AREA_public</td></tr>
+ <tr><td></td><td></td></tr>
+</table>
+
+## Webserver Berechtigungen
+Prinzipiell gibt es Nutzer (User) die in Gruppen (Groups) zusammengefasst sind.
+Diesen Groups sind Bereiche (AREA) zugeteilt, die lesend oder schreibend (noch offen ob das System bleibt!!) genutzt werden können. Die Bereiche (AREA) sind virtuelle und reale Ressourcen, die sich speziell an der URL unterscheiden. Zunächst sollten zuerst die AREAS definiert werden, damit überhaupt ein Zugriff auf die Webseite von doorpi möglich wird.
+
+Die folgenden Sektionen sind die AREAS die bei der Write/Read Permission angegeben wurden und dienen nur als Beispiel. Jedoch muss immer die AREA_public angegeben werden, damit auf das Webinterface zugegriffen werden kann.
+
+<table>
+ <tr><td>Sektion</td><td width="100%"><b>[AREA_public]</b></td></tr>
+ <tr><td></td>
+ 	<td>
+ 		Wenn keine Berechtigungen notwendig:<br />
+ 		.*<br />
+	 	Ansonsten müssen folgende Resourcen angegeben werden:<br />
+	 	/dashboard/bower_components/.*<br />
+	 	/dashboard/dist/.*<br />
+	 	/dashboard/js/.*<br />
+	 	/dashboard/less/.*<br />
+	 	/login.html<br />
+	 	/favicon.ico<br />
+	 </td>
+ </tr>
+</table>
+
+Dies sind nun Beispiele für weitere AREAS:
+
+<table>
+ <tr><td>Sektion</td><td width="100%"><b>[AREA_config]</b></td></tr>
+ <tr><td></td>
+	 <td>
+		/control/config_value_get<br />
+	 	/control/config_value_set<br />
+	 	/control/config_value_delete<br />
+	 	/control/config_save<br />
+	 	/control/config_get_configfile</br>
+ 	</td>
+ </tr>
+</table>
+
+<table>
+ <tr><td>Sektion</td><td width="100%"><b>[AREA_dashboard]</b></td></tr>
+ <tr><td></td>
+ 	<td>/dashboard/pages/.*html</td>
+ </tr>
+</table>
+
+<table>
+ <tr><td>Sektion</td><td width="100%"><b>[AREA_status]</b></td></tr>
+ <tr><td></td>
+	 <td>
+	 	/status<br />
+	 	/mirror<br />
+ 	</td>
+ </tr>
+</table>
+
+Nachdem die AREAS definiert wurden, können nun Benutzer, Gruppen und die Berechtigungen auf die einzelnen AREAS gesetzt werden.
+
+<table>
+ <tr><td>Sektion</td><td width="100%"><b>[User]</b></td></tr>
+ <tr><td>Wert</td><td><i>[Benutzername] = [Passwort]</i></td></tr>
+ <tr><td>Beispiel</td>
+	 <td>
+	 	admin = admin1234<br />
+	 	doorpi = d00rpI<br />
+	 	visitor = visitor<br />
+ 	</td>
+ </tr>
+</table>
+
+<table>
+ <tr><td>Sektion</td><td width="100%"><b>[Group]</b></td></tr>
+ <tr><td>Wert</td><td><i>[GroupName] = [Benutzername1],[Benutzername2],[...]</i></td></tr>
+ <tr><td>Beispiel</td>
+	 <td>
+	 	administrators = admin, doorpi<br />
+	 	guests = visitor<br />
+	 </td>
+ </tr>
+</table>
+
+<table>
+ <tr><td>Sektion</td><td width="100%"><b>[WritePermission] und [ReadPermission]</b></td></tr>
+ <tr><td>Wert</td><td><i>[GroupName] = [AreaName]</i></td></tr>
+ <tr><td>Beispiel</td>
+	 <td>
+	 	[WritePermission]<br />
+	 	administrators = dashboard,status,config<br />
+	 	[ReadPermission]<br />
+	 	guests = dashboard<br />
+	 </td>
+ </tr>
+</table>
+
 ## Events
 folgt noch
