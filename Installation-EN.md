@@ -6,7 +6,7 @@
 * optional: Webcam for video transmission (e.g. Raspberry Pi Cam)
 * optional: RFID-module, at the moment only the RDM6300 is supported
 
-_Note: The installation-script for automatic installation is obsolete and only compatible with the PJSUA library. Until the scipt is update, please install DoorPi manuelly. _
+_Note: The installation-script for automatic installation is obsolete and only compatible with the PJSUA library. Until the scipt is update, please install DoorPi manuelly._
 ***
 
 ## Install Software
