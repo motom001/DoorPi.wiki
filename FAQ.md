@@ -1,6 +1,6 @@
 # DoorPi FAQ
 
-#### DoorPi bleibt hängen bei [sipphone.by_pjsua] dialtone is missing or not readable - create it now
+#### DoorPi bleibt bei [sipphone.by_pjsua] dialtone is missing or not readable - create it now hängen
 Datei löschen und DoorPi neustarten
 
 ***
