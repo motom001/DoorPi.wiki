@@ -8,8 +8,16 @@
 
 _Note: The installation-script for automatic installation is obsolete and only compatible with the PJSUA library. Until the scipt is update, please install DoorPi manuelly._
 ***
+## manual installation
+### installation of dependeces 
+#### Python daemon
+To run doorpi as service on startup, you need to install the python daemon package:
+`sudo apt-get install python-daemon`
+#### SIP-library
+You can use DooPir with two different librarys for SIP. But at the moment only one works 100%. You should use Linphone Python. Aditionally the developer is focused on linphone (it's the only way to use video)
+***
 
-## Install Software
+## Install software by script (old manual)
 ### Installation of the OS Raspbian
 1. Load the newest Version von Raspbian from: [raspberrypi.org](http://downloads.raspberrypi.org/raspbian_latest)
 2. Follow the installation instructions from: [raspberrypi.org image installation](http://www.raspberrypi.org/documentation/installation/installing-images/README.md)
