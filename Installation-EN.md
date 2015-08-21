@@ -1,9 +1,12 @@
 ## Requirements
-1. Raspberry Pi (or another single board computer) with a SD-Card, Power-Supply and installed OS. This tutorial is based on an excisting installation of Raspbian ([download and installation](https://www.raspberrypi.org/downloads/))
-2. Soundcard like this: USB 2.0 Headset-Adapter (http://www.conrad.de/ce/de/product/872300)
-3. SD-Card like this: microSDHC-Karte 16 GB Transcend Premium 300x Class 10 UHS-I inkl. SD-Adapter (16GB are not necessary if you only want to install DoorPi. Class 10 is the speed of the card which should be high enough; http://www.conrad.de/ce/de/product/284241)
-4. PiFace or a relais for GPIO
+* Raspberry Pi (or another single board computer) with a SD-Card, Power-Supply and installed OS. This tutorial is based on an excisting installation of Raspbian ([download and installation](https://www.raspberrypi.org/downloads/))
+* Soundcard like this: USB 2.0 Headset-Adapter (http://www.conrad.de/ce/de/product/872300), to plugin in microphone and speaker
+* recommended: SIP-Server. For video transmission VP8 passthrough has to be supported.
+* optional: relay for the door opener or any toher hardware, through GPIO (with an relay module) or PiFace Digital
+* optional: Webcam for video transmission (e.g. Raspberry Pi Cam)
+* optional: RFID-module, at the moment only the RDM6300 is supported
 
+_Note: The installation-script for automatic installation is obsolete and only compatible with the PJSUA library. Until the scipt is update, please install DoorPi manuelly. _
 ***
 
 ## Install Software
