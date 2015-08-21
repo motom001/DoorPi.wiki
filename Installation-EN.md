@@ -34,40 +34,60 @@ see the script below
 #### optional: Python watchdog
 if you want to use the filesystem keyboard (switch GPIOs through files), you need to install the watchdog.
 For Debian Wheezy:
+
     sudo apt-get install python-yaml
     sudo easy_install watchdog
 
 For Debian Jessie:
+
     sudo apt-get install python-watchdog
+
 #### optional: RPi.GPIO
 normally Raspbian already includes this Python Modul, if not install it like this:
+
     sudo apt-get install python-rpi.gpio
+
 Users with BananaPi (Pro) can use the modified Verions [here](https://github.com/LeMaker/RPi.GPIO_BP).
 #### optional: pifacedigitalio
 this modul should already be installed on Raspbian, if not:
+
     sudo apt-get install python-pifacedigitalio
 
 ### Installation of DoorPi
 Download the current verions of DoorPi:
+
     sudo git clone https://github.com/motom001/DoorPi /home/DoorPI
+
 Now generate the log-folder and customize the right:
+
     sudo chown -R pi: /home/DoorPI
     sudo mkdir /var/log/doorpi
     sudo chown pi: /var/log/doorpi
+
 Now install DoorPi as system-service und activate on startup:
+
     sudo cp /home/DoorPI/docs/service/doorpi /etc/init.d/
     sudo update-rc.d doorpi defaults
+
 ##### Video
 For video-support you can use a video4linux compatibel cam. The driver should be loaded automatically for most cameras. The RasPi Cam, you have to activate on 'raspi-config' and load the kernel-module:
+
     sudo raspi-config
     sudo modprobe bcm2835-v4l2
+
 to load the module on startup you have to run this command once:
+
     echo bcm2835-v4l2 >> /etc/modules
+
 ##### RFID
 To open a door with an RFID-Chip you can use the RDM6300 module. You have to install it on the serial port and deactivate the serial console of Raspbian. You have to delete the following parameter in '/boot/cmdline.txt':
+
     console=ttyAMA0,115200
+
 and in '/etc/inittab'
+
     T0:23:respawn:/sbin/getty -L ttyAMA0 115200 vt100
+
 now reboot the device and DoorPi is able to use the RFID module.
 ***
 
