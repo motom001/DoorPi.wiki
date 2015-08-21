@@ -12,9 +12,25 @@ _Note: The installation-script for automatic installation is obsolete and only c
 ### installation of dependeces 
 #### Python daemon
 To run doorpi as service on startup, you need to install the python daemon package:
+
 `sudo apt-get install python-daemon`
+
 #### SIP-library
 You can use DooPir with two different librarys for SIP. But at the moment only one works 100%. You should use Linphone Python. Aditionally the developer is focused on linphone (it's the only way to use video)
+##### Linphone Python
+You can find the detailed instructions here: [Raspberrypi:start](https://wiki.linphone.org/wiki/index.php/Raspberrypi:start)
+
+These are the commands summarized, to install the newest version:
+
+`wget http://linphone.org/releases/linphone-python-raspberry/linphone4raspberry-3.8.0-cp27-none-any.whl
+sudo apt-get install python-setuptools
+sudo easy_install pip
+sudo pip install wheel
+sudo pip install --upgrade pip
+sudo pip install linphone4raspberry-3.8.0-cp27-none-any.whl`
+
+##### alternative PJSUA Pyhton Modul
+see the script below
 ***
 
 ## Install software by script (old manual)
