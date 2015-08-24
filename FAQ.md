@@ -40,3 +40,16 @@ Diese Meldung erscheint momentan bei Verwendung von pjsua. Bis dieser Fehler beh
 
     [SIP-Phone]
     sipphonetyp = linphone
+
+#### Wie installiere ich pip?
+Python 2:
+
+    sudo apt-get install python3-setuptools
+    sudo easy_install3 pip
+
+Python 3:
+
+    sudo apt-get install python3-setuptools
+    sudo easy_install3 pip
+
+***
