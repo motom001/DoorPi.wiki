@@ -18,7 +18,7 @@ Sektion für generelle Einstellungen von DoorPi
  <tr><td>Schlüssel</td><td width="100%"><b>snapshot_path</b></td></tr>
  <tr><td>Wert</td><td>Dateipfad</td></tr>
  <tr><td>Vorgabe</td><td>!BASEPATH!/../DoorPiWeb/snapshots/</td></tr>
- <tr><td></td><td>Legt fest wo Bilder gespeichert werden. Sollte sich im DoorPiWeb Pfad befinden, da die Bilder im Webinterface zurzeit noch nicht dargestellt werden können.</td></tr>
+ <tr><td></td><td>Legt fest wo Bilder gespeichert werden. Sollte sich im DoorPiWeb Pfad befinden, da die Bilder ansonsten nicht im Webinterface dargestellt werden können.</td></tr>
 </table>
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>number_of_snapshots</b></td></tr>
