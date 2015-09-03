@@ -383,8 +383,8 @@ Beispiel
 </table>
 <table>
  <tr><td>Aktion</td><td width="100%"><b>mailto</b></td></tr>
- <tr><td>Parameter</td><td><i>Empfänger,Betreff,Nachricht</i></td></tr>
- <tr><td></td><td>Sendet eine E-Mail an <i>Empfänger</i>.</td></tr>
+ <tr><td>Parameter</td><td><i>Empfänger,Betreff,Nachricht,Snapshot(Boolean)</i></td></tr>
+ <tr><td></td><td>Sendet eine E-Mail an <i>Empfänger</i> mit der Möglichkeit ein Bild von der Kamera als Anhang hinzuzufügen. </td></tr>
 </table>
 <table>
  <tr><td>Aktion</td><td width="100%"><b>sleep</b></td></tr>
