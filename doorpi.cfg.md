@@ -14,6 +14,24 @@ Sektion für generelle Einstellungen von DoorPi
  <tr><td>Vorgabe</td><td>!BASEPATH!/conf/eventlog.db</td></tr>
  <tr><td></td><td>Eventlog Datenbank Datei in der alle Events aufgezeichnet werden</td></tr>
 </table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>snapshot_path</b></td></tr>
+ <tr><td>Wert</td><td>Dateipfad</td></tr>
+ <tr><td>Vorgabe</td><td>!BASEPATH!/../DoorPiWeb/snapshots/</td></tr>
+ <tr><td></td><td>Legt fest wo Bilder gespeichert werden. Sollte sich im DoorPiWeb Pfad befinden, da die Bilder im Webinterface zurzeit noch nicht dargestellt werden können.</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>number_of_snapshots</b></td></tr>
+ <tr><td>Wert</td><td>Anzahl</td></tr>
+ <tr><td>Vorgabe</td><td>10</td></tr>
+ <tr><td></td><td>Wieviele Bilder gespeichert werden sollen.</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>snapshot_size</b></td></tr>
+ <tr><td>Wert</td><td><i>Größenangabe<i></td></tr>
+ <tr><td>Vorgabe</td><td> 1280x720 </td></tr>
+ <tr><td></td><td>Definiert die Bildgröße bei der Aktion <i>take_snapshot<i></td></tr>
+</table>
 
 ## [SIP-Phone]
 
@@ -387,6 +405,11 @@ Beispiel
  <tr><td>Aktion</td><td width="100%"><b>log</b></td></tr>
  <tr><td>Parameter</td><td><i>Nachricht</i></td></tr>
  <tr><td></td><td>Schreibt <i>Nachricht</i> ins Logfile.</td></tr>
+</table>
+<table>
+ <tr><td>Aktion</td><td width="100%"><b>take_snapshot</b></td></tr>
+ <tr><td>Parameter</td><td><i>-</i></td></tr>
+ <tr><td></td><td>Speichert ein Bild von der Kamera in den gegebenen Ordner. siehe "snapshot_path"</td></tr>
 </table>
 
 ## [DoorPiWeb]
