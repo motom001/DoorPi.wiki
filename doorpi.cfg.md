@@ -30,7 +30,7 @@ Sektion für generelle Einstellungen von DoorPi
  <tr><td>Schlüssel</td><td width="100%"><b>snapshot_size</b></td></tr>
  <tr><td>Wert</td><td><i>Größenangabe<i></td></tr>
  <tr><td>Vorgabe</td><td> 1280x720 </td></tr>
- <tr><td></td><td>Definiert die Bildgröße in den Aktionen <i>take_snapshot<i> und <i>mailto.</i></td></tr>
+ <tr><td></td><td>Definiert die Bildgröße in den Aktionen <i>take_snapshot</i> und <i>mailto.</i></td></tr>
 </table>
 
 ## [SIP-Phone]
