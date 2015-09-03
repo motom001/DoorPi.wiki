@@ -409,7 +409,7 @@ Beispiel
 <table>
  <tr><td>Aktion</td><td width="100%"><b>take_snapshot</b></td></tr>
  <tr><td>Parameter</td><td><i>-</i></td></tr>
- <tr><td></td><td>Speichert ein Bild von der Kamera in den gegebenen Ordner. Siehe <i>snapshot_path</i> im [DoorPi] Bereich. Es wird <b>fswebcam</b> benötigt:</br><i>sudo apt-get install fswebcam</i></td></tr>
+ <tr><td></td><td>Speichert ein Bild von der Kamera in den gegebenen Ordner. Siehe <i>snapshot_path</i> im [DoorPi] Bereich. Es wird <b>fswebcam</b> benötigt:<br/> <i>sudo apt-get install fswebcam</i></td></tr>
 </table>
 
 ## [DoorPiWeb]
