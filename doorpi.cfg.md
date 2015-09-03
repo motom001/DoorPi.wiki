@@ -409,7 +409,7 @@ Beispiel
 <table>
  <tr><td>Aktion</td><td width="100%"><b>take_snapshot</b></td></tr>
  <tr><td>Parameter</td><td><i>-</i></td></tr>
- <tr><td></td><td>Speichert ein Bild von der Kamera in den gegebenen Ordner. siehe "snapshot_path"</td></tr>
+ <tr><td></td><td>Speichert ein Bild von der Kamera in den gegebenen Ordner. Siehe <i>"snapshot_path"</i> im [DoorPi] Bereich.</td></tr>
 </table>
 
 ## [DoorPiWeb]
