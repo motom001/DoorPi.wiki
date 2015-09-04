@@ -65,25 +65,25 @@ Einstellungen für den SIP-Client und Anrufe
 Die folgenden Parameter beziehen sich auf den sipphonetyp <i>linphone</i>:
 ### SIP-Einstellungen
 <table>
- <tr><td>Schlüssel</td><td width="100%"><b>server</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>sipserver_server</b></td></tr>
  <tr><td>Wert</td><td><i>Adresse des SIP-Servers</i></td></tr>
  <tr><td>Vorgabe</td><td>-</td></tr>
  <tr><td></td><td>Hostname oder IP des SIP-Servers. Wird kein Server angegeben, wird DoorPi im "standalone"-Modus gestartet.</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td width="100%"><b>username</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>sipserver_username</b></td></tr>
  <tr><td>Wert</td><td><i>Benutzername</i></td></tr>
  <tr><td>Vorgabe</td><td>-</td></tr>
  <tr><td></td><td>Benutzername des SIP-Accounts</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td width="100%"><b>password</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>sipserver_password</b></td></tr>
  <tr><td>Wert</td><td><i>Passwort</i></td></tr>
  <tr><td>Vorgabe</td><td><i>username</i></td></tr>
  <tr><td></td><td>Passwort des SIP-Accounts</td></tr>
 </table>
 <table>
- <tr><td>Schlüssel</td><td width="100%"><b>realm</b></td></tr>
+ <tr><td>Schlüssel</td><td width="100%"><b>sipserver_realm</b></td></tr>
  <tr><td>Wert</td><td><i>SIP-Realm</i></td></tr>
  <tr><td>Vorgabe</td><td><i>server</i></td></tr>
  <tr><td></td><td>Wird bei den meisten SIP-Anlagen nicht verwendet.</td></tr>
