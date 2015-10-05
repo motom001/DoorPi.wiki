@@ -223,7 +223,7 @@ Definition von keyboards ("Eingabegeräten")
 ## [<i>Keyboardalias</i>_keyboard]
 Sektion zur Konfiguration eines vorher unter dem Namen <i>Keyboardalias</i> in <tt>[keyboards]</tt> definierten Keyboards. Die jeweiligen Konfigurationsparameter hängen vom Typ des Keyboards ab.
 
-#### gpio u. piface
+#### gpio
 <table>
  <tr><td>Schlüssel</td><td width="100%"><b>bouncetime</b></td></tr>
  <tr><td>Wert</td><td><i>Zeit in Millisekunden</i></td></tr>
@@ -235,6 +235,48 @@ Sektion zur Konfiguration eines vorher unter dem Namen <i>Keyboardalias</i> in <
  <tr><td>Wert</td><td><i>0 / 1</i></td></tr>
  <tr><td>Vorgabe</td><td>0</td></tr>
  <tr><td></td><td>0: VCC am Eingang ist HIGH level<br />1: VCC am Eingang ist LOW level</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>pressed_on_keydown</b></td></tr>
+ <tr><td>Wert</td><td><i>True / False</i></td></tr>
+ <tr><td>Vorgabe</td><td>True</td></tr>
+ <tr><td>Version</td><td>ab 2.4.1.8</td></tr>
+ <tr><td></td><td>True: OnKeyPressed Event wird zusammen mit OnKeyDown Event ausgelöst<br />False: OnKeyPressed Event wird zusammen mit OnKeyUp Event ausgelöst</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>mode</b></td></tr>
+ <tr><td>Wert</td><td><i>BOARD / BCM</i></td></tr>
+ <tr><td>Vorgabe</td><td>BOARD</td></tr>
+ <tr><td>Version</td><td>ab 2.4.1.8</td></tr>
+ <tr><td></td><td>bestimmt welcher GPIO Modus zur Nummerierung verwendet wird<br /><a href="http://raspberrypi.stackexchange.com/a/12967">What is the difference between BOARD and BCM for GPIO pin numbering?</a></td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>pull_up_down</b></td></tr>
+ <tr><td>Wert</td><td><i>PUD_DOWN / PUD_UP / PUD_OFF</i></td></tr>
+ <tr><td>Vorgabe</td><td>PUD_OFF</td></tr>
+ <tr><td>Version</td><td>ab 2.4.1.8</td></tr>
+ <tr><td></td><td>bestimmt den GPIO Pull-Up- oder Pull-Down-Widerstand<br /><a href="http://www.gtkdb.de/index_36_2679.html">Raspbian: Pull-Up/Down eines GPIO-Eingangs in Python aktivieren</a></td></tr>
+</table>
+
+#### piface
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>bouncetime</b></td></tr>
+ <tr><td>Wert</td><td><i>Zeit in Millisekunden</i></td></tr>
+ <tr><td>Vorgabe</td><td>2000</td></tr>
+ <tr><td></td><td>Entprellungszeit für Eingänge. Weitere Flankenänderungen werden für den angegebenen Zeitraum ignoriert.</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>polarity</b></td></tr>
+ <tr><td>Wert</td><td><i>0 / 1</i></td></tr>
+ <tr><td>Vorgabe</td><td>0</td></tr>
+ <tr><td></td><td>0: VCC am Eingang ist HIGH level<br />1: VCC am Eingang ist LOW level</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>pressed_on_keydown</b></td></tr>
+ <tr><td>Wert</td><td><i>True / False</i></td></tr>
+ <tr><td>Vorgabe</td><td>True</td></tr>
+ <tr><td>Version</td><td>ab 2.4.1.8</td></tr>
+ <tr><td></td><td>True: OnKeyPressed Event wird zusammen mit OnKeyDown Event ausgelöst<br />False: OnKeyPressed Event wird zusammen mit OnKeyUp Event ausgelöst</td></tr>
 </table>
 
 #### filesystem
@@ -255,6 +297,13 @@ Sektion zur Konfiguration eines vorher unter dem Namen <i>Keyboardalias</i> in <
  <tr><td>Wert</td><td><i>Verzeichnispfad für virtuelle Ausgänge</i></td></tr>
  <tr><td>Vorgabe</td><td></td></tr>
  <tr><td></td><td>In diesem Verzeichnis werden die virtuellen Ausgänge mit dem unter InputPins definierten Namen als Datei angelegt und geschrieben.</td></tr>
+</table>
+<table>
+ <tr><td>Schlüssel</td><td width="100%"><b>pressed_on_keydown</b></td></tr>
+ <tr><td>Wert</td><td><i>True / False</i></td></tr>
+ <tr><td>Vorgabe</td><td>True</td></tr>
+ <tr><td>Version</td><td>ab 2.4.1.8</td></tr>
+ <tr><td></td><td>True: OnKeyPressed Event wird zusammen mit OnKeyDown Event ausgelöst<br />False: OnKeyPressed Event wird zusammen mit OnKeyUp Event ausgelöst</td></tr>
 </table>
 
 #### rdm6300
