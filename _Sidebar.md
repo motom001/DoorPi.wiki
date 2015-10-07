@@ -3,6 +3,7 @@
 Inhaltsverzeichnis
 
 * [[Installation]]
+ * [[BananaPi-(Pro)-DE]] // [[BananaPi-(Pro)-EN]]
 * [[Konfiguration]]
-* [[doorpi.cfg]]
+ * [[doorpi.cfg]]
 * [[FAQ]]
