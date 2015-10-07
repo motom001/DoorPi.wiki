@@ -1,4 +1,4 @@
-## Willkomen im DoorPi Wiki! // Welcome to the DoorPi wiki!
+## Willkomen im DoorPi Wiki! // Welcome to DoorPi wiki!
 
 <table>
 <tr><td>Deutsch</td><td>English</td></tr>
