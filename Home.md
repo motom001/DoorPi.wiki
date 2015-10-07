@@ -1,5 +1,3 @@
-## Willkomen im DoorPi Wiki! // Welcome to DoorPi wiki!
-
 <table>
 <tr><td>Deutsch</td><td>English</td></tr>
 <tr><td>
