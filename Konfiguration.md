@@ -2,7 +2,7 @@
 
 In der Konfigurationsdatei wird neben der Grundkonfiguration festgelegt, mit welchen Aktionen DoorPi auf Ereignisse reagieren soll.
 
-Beim automatischen Start von DoorPi als Dienst wird standardmäßig die Datei `conf/doorpi.cfg` geladen.
+Beim automatischen Start von DoorPi als Dienst wird standardmäßig die Datei `conf/doorpi.ini` geladen.
 Beim manuellen Start von DoorPi über die Kommandozeile ist der Parameter `--configfile` erforderlich und muss mit absolutem Pfad auf eine Konfigurationsdatei verweisen. Wenn dieser Parameter fehlt, oder die Konfigurationsdatei nicht lesbar ist, wird DoorPi mit entsprechender Fehlermeldung beendet.
 
 ### Aufbau
